@@ -1,0 +1,24 @@
+{
+  "name": "codex-taskboard",
+  "version": "0.1.0",
+  "description": "本机优先的 Codex 个人项目任务面板",
+  "author": {
+    "name": "Codex Personal Taskboard contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "任务面板",
+    "shortDescription": "管理并自动推进 Codex 项目任务",
+    "longDescription": "连接本机 Codex 任务面板，查询、创建和更新任务，按用户选择导入 Codex 对话，并按设定并发数触发自动扫描。任务数据只保存在本机。",
+    "developerName": "Codex Personal Taskboard contributors",
+    "category": "Productivity",
+    "capabilities": ["读取本机任务", "创建与更新任务", "手动导入对话", "扫描并推进项目"],
+    "defaultPrompt": [
+      "打开我的任务面板并汇报当前进度。",
+      "扫描已接入项目并推进可执行任务。",
+      "列出所有待我审核和被阻塞的任务。"
+    ],
+    "brandColor": "#6D5BD0"
+  },
+  "mcpServers": "./.mcp.json"
+}

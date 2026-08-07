@@ -1,0 +1,148 @@
+{
+  "projects": [
+    {
+      "id": "demo-content",
+      "name": "示例内容项目",
+      "path": "/tmp/codex-taskboard-demo/content",
+      "kind": "local",
+      "isGit": true,
+      "enabled": true,
+      "priority": 10,
+      "lastDiscoveredAt": "2026-08-07T01:00:00.000Z"
+    },
+    {
+      "id": "demo-product",
+      "name": "示例产品发布",
+      "path": "/tmp/codex-taskboard-demo/product",
+      "kind": "local",
+      "isGit": true,
+      "enabled": true,
+      "priority": 20,
+      "lastDiscoveredAt": "2026-08-07T01:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "demo-task-1",
+      "number": 1,
+      "projectId": "demo-content",
+      "title": "明确首期内容的目标读者",
+      "objective": "确定一类清晰的示例读者",
+      "context": "虚构演示任务",
+      "inputs": "三条访谈摘要",
+      "acceptance": "形成一页读者画像并由用户确认",
+      "status": "inbox",
+      "priority": "high",
+      "tags": ["内容", "定位"],
+      "source": "manual",
+      "startedAt": "2026-08-06T02:10:00.000Z",
+      "createdAt": "2026-08-06T02:10:00.000Z",
+      "updatedAt": "2026-08-06T02:10:00.000Z"
+    },
+    {
+      "id": "demo-task-2",
+      "number": 2,
+      "projectId": "demo-product",
+      "title": "准备产品发布检查清单",
+      "objective": "完成发布前检查清单",
+      "context": "虚构演示任务",
+      "inputs": "功能列表与测试结果",
+      "acceptance": "所有必检项有负责人和证据",
+      "status": "ready",
+      "priority": "medium",
+      "tags": ["发布", "检查"],
+      "source": "manual",
+      "startedAt": "2026-08-06T03:20:00.000Z",
+      "createdAt": "2026-08-06T03:20:00.000Z",
+      "updatedAt": "2026-08-06T03:20:00.000Z"
+    },
+    {
+      "id": "demo-task-3",
+      "number": 3,
+      "projectId": "demo-content",
+      "title": "生成首期内容草稿",
+      "objective": "完成可审核的内容草稿",
+      "context": "虚构演示任务",
+      "inputs": "已确认的主题和素材",
+      "acceptance": "草稿完整且可进入人工审核",
+      "status": "running",
+      "priority": "high",
+      "tags": ["内容", "Codex执行"],
+      "source": "codex",
+      "startedAt": "2026-08-07T00:30:00.000Z",
+      "createdAt": "2026-08-07T00:30:00.000Z",
+      "updatedAt": "2026-08-07T01:30:00.000Z"
+    },
+    {
+      "id": "demo-task-4",
+      "number": 4,
+      "projectId": "demo-product",
+      "title": "审核安装说明与隐私边界",
+      "objective": "确认公开说明准确",
+      "context": "虚构演示任务",
+      "inputs": "安装文档和隐私说明",
+      "acceptance": "用户确认文档可公开",
+      "status": "review",
+      "priority": "urgent",
+      "tags": ["文档", "隐私"],
+      "source": "manual",
+      "resultSummary": "安装流程已验证，等待用户最终确认。",
+      "startedAt": "2026-08-05T06:40:00.000Z",
+      "createdAt": "2026-08-05T06:40:00.000Z",
+      "updatedAt": "2026-08-07T01:40:00.000Z"
+    },
+    {
+      "id": "demo-task-5",
+      "number": 5,
+      "projectId": "demo-content",
+      "title": "完成示例素材归档",
+      "objective": "整理演示素材",
+      "context": "虚构演示任务",
+      "inputs": "示例文件",
+      "acceptance": "目录清晰且无真实用户数据",
+      "status": "completed",
+      "priority": "low",
+      "tags": ["归档"],
+      "source": "manual",
+      "startedAt": "2026-08-04T04:15:00.000Z",
+      "createdAt": "2026-08-04T04:15:00.000Z",
+      "updatedAt": "2026-08-06T08:00:00.000Z"
+    },
+    {
+      "id": "demo-task-6",
+      "number": 6,
+      "projectId": "demo-product",
+      "title": "等待示例图标最终确认",
+      "objective": "选择公开版图标",
+      "context": "虚构演示任务",
+      "inputs": "两版候选图标",
+      "acceptance": "用户明确选择其中一版",
+      "status": "blocked",
+      "priority": "medium",
+      "tags": ["视觉", "待确认"],
+      "source": "manual",
+      "blockedReason": "等待用户选择示例图标",
+      "startedAt": "2026-08-06T07:25:00.000Z",
+      "createdAt": "2026-08-06T07:25:00.000Z",
+      "updatedAt": "2026-08-06T07:25:00.000Z"
+    }
+  ],
+  "runs": [
+    {
+      "id": "demo-run-1",
+      "taskId": "demo-task-3",
+      "projectId": "demo-content",
+      "status": "running",
+      "summary": "正在生成演示内容草稿",
+      "startedAt": "2026-08-07T01:30:00.000Z"
+    }
+  ],
+  "activity": [],
+  "settings": {
+    "scanIntervalMinutes": 60,
+    "maxConcurrency": 3,
+    "autoExecution": false,
+    "lastScanAt": "2026-08-07T01:45:00.000Z"
+  },
+  "nextTaskNumber": 7
+}

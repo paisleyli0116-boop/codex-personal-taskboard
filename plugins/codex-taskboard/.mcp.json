@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "codex-taskboard": {
+      "command": "node",
+      "args": ["./scripts/taskboard-mcp.mjs"],
+      "cwd": "."
+    }
+  }
+}
